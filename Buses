@@ -1,0 +1,46 @@
+using System;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        // ---------- AUTOBUS PLATINUM ----------
+        int asientosPlatinum = 22;
+        int pasajerosPlatinum = 5;
+        int precioPlatinum = 1000;
+
+        int rutasTotalesPlatinum = 10;
+        int rutasRecorridasPlatinum = 6;
+        int rutasFaltantesPlatinum = rutasTotalesPlatinum - rutasRecorridasPlatinum;
+
+        int ventasPlatinum = pasajerosPlatinum * precioPlatinum;
+        int disponiblesPlatinum = asientosPlatinum - pasajerosPlatinum;
+
+        // ---------- AUTOBUS GOLD ----------
+        int asientosGold = 15;
+        int pasajerosGold = 3;
+        int precioGold = 1333;
+
+        int rutasTotalesGold = 8;
+        int rutasRecorridasGold = 5;
+        int rutasFaltantesGold = rutasTotalesGold - rutasRecorridasGold;
+
+        int ventasGold = pasajerosGold * precioGold;
+        int disponiblesGold = asientosGold - pasajerosGold;
+
+        // ---------- RESULTADOS ----------
+        Console.WriteLine("Auto Bus Platinum " + pasajerosPlatinum +
+        " Pasajeros Ventas " + ventasPlatinum +
+        " quedan " + disponiblesPlatinum + " asientos disponibles");
+        Console.WriteLine("Rutas recorridas: " + rutasRecorridasPlatinum +
+        " | Rutas faltantes: " + rutasFaltantesPlatinum);
+
+        Console.WriteLine("-----------------------------");
+
+        Console.WriteLine("Auto Bus Gold " + pasajerosGold +
+        " Pasajeros Ventas " + ventasGold +
+        " quedan " + disponiblesGold + " asientos disponibles");
+        Console.WriteLine("Rutas recorridas: " + rutasRecorridasGold +
+        " | Rutas faltantes: " + rutasFaltantesGold);
+    }
+}
